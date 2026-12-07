@@ -4,12 +4,12 @@ use crate::parser::Diagnostic;
 use crate::pet_pixel::Mood;
 use crate::runner;
 use ratatui::{
-    DefaultTerminal, Frame,
     crossterm::event::{self, Event, KeyCode, KeyEventKind},
     layout::{Alignment, Constraint, Layout, Rect},
     style::{Color, Modifier, Style},
     text::{Line, Span},
     widgets::{Block, List, ListItem, ListState, Padding, Paragraph, Wrap},
+    DefaultTerminal, Frame,
 };
 use std::collections::HashMap;
 use std::path::Path;

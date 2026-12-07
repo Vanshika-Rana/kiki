@@ -10,7 +10,7 @@ Her mood shows how your code is doing:
 - ❤️ **red**: 1 to 3 errors
 - 💙 **blue**, crying: 4 or more errors
 
-![Kiki watching a project with errors](docs/kiki.png)
+![Kiki](https://raw.githubusercontent.com/Vanshika-Rana/kiki/main/docs/kiki.png)
 
 ## What she does
 
@@ -21,6 +21,12 @@ Her mood shows how your code is doing:
   (j/k to move, r to re-check, q to quit)
 
 ## Install
+
+```
+cargo install kiki-crab
+```
+
+This installs the `kiki` command. Or from source:
 
 ```
 git clone https://github.com/Vanshika-Rana/kiki
