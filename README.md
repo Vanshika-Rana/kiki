@@ -10,6 +10,8 @@ Her mood shows how your code is doing:
 - ❤️ **red**: 1 to 3 errors
 - 💙 **blue**, crying: 4 or more errors
 
+![Kiki watching a project with errors](docs/kiki.png)
+
 ## What she does
 
 - `kiki check` – checks your project and explains every error
